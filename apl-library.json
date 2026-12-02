@@ -1,0 +1,20 @@
+{
+  "name": "supervisor",
+  "package": "supervisor",
+  "version": "1.0.0",
+  "title": "مكتبة supervisor — إدارة العمليات للغة APL",
+  "description": "إدارة العمليات. كلمات عربية للغة APL تلف حزمة supervisor.",
+  "entry": "supervisor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "supervisor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "supervisor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-supervisor"
+}
