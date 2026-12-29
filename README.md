@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة supervisor للغة APL
 
 إدارة العمليات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `supervisor`.
